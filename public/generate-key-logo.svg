@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- background -->
+  <rect x="0" y="0" width="64" height="64" rx="12" fill="#111827"></rect>
+
+  <!-- key head -->
+  <circle cx="26" cy="32" r="10" fill="none" stroke="#E5E7EB" stroke-width="4"></circle>
+
+  <!-- key shaft -->
+  <rect x="34" y="30" width="18" height="4" rx="2" fill="#E5E7EB"></rect>
+
+  <!-- key teeth -->
+  <rect x="46" y="26" width="4" height="6" fill="#E5E7EB"></rect>
+  <rect x="52" y="30" width="4" height="6" fill="#E5E7EB"></rect>
+
+  <!-- randomness dots (uuid/s
+--></svg>

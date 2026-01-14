@@ -1,4 +1,4 @@
-import { Moon, Sun, Key } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
 
 export function Header() {
@@ -9,7 +9,7 @@ export function Header() {
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Key className="w-6 h-6 text-primary" />
+            <img src="/generate-key-logo.svg" alt="KeyGen Logo" className="w-6 h-6" />
             <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
               KeyGen
             </h1>
